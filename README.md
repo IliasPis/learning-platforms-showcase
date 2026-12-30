@@ -5,7 +5,6 @@
 <table>
   <tr>
     <th align="left">Platform</th>
-    <th align="left">Topic</th>
     <th align="left">Built on</th>
     <th align="left">Year</th>
     <th align="left">Live</th>
@@ -13,7 +12,6 @@
   </tr>
   <tr>
     <td><b><a href="#life-mercury-free-e-hub">LIFE Mercury-Free e-Hub</a></b></td>
-    <td>Mercury pollution</td>
     <td>WordPress</td>
     <td>2023</td>
     <td><a href="https://e-hub.life-mercury-free.eu/en/">e-hub.life-mercury-free.eu</a></td>
@@ -21,7 +19,6 @@
   </tr>
   <tr>
     <td><b><a href="#nutriclime-learning-tool">NutriClime Learning Tool</a></b></td>
-    <td>Nutrition and climate</td>
     <td>Moodle</td>
     <td>2023</td>
     <td><a href="https://nutriclime-learning.eu/">nutriclime-learning.eu</a></td>
@@ -29,7 +26,6 @@
   </tr>
   <tr>
     <td><b><a href="#com-learning-platform">COM learning platform</a></b></td>
-    <td>Organic waste</td>
     <td>WordPress</td>
     <td>2023</td>
     <td><a href="https://gamefied-platform.com-euproject.eu/">gamefied-platform.com-euproject.eu</a></td>
@@ -37,7 +33,6 @@
   </tr>
   <tr>
     <td><b><a href="#mental-mobile-health">Mental Mobile Health</a></b></td>
-    <td>Mental health</td>
     <td>Moodle</td>
     <td>2024</td>
     <td><a href="https://mental-mobile-health-training-tool.eu/">mental-mobile-health-training-tool.eu</a></td>
